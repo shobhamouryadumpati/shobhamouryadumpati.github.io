@@ -979,12 +979,6 @@
   }
 });
 
-handler.setInputAction((movement) => {
-  const picked = viewer.scene.pick(movement.position);
-  if (Cesium.defined(picked) && picked.id) {
-    alert("Satellite: " + picked.id.name);
-  }
-}, Cesium.ScreenSpaceEventType.LEFT_CLICK);
 
 
 
