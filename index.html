@@ -37,20 +37,16 @@
     }
   ],
   "knowsAbout": [
-    "Synthetic aperture radar",
-    "Radar interferometry",
-    "Radar altimetry",
-    "Laser altimetry",
-    "Planetary science",
-    "Glaciology",
+    "Remote Sensing",
+    "Earth Observation",
+    "GIS",
+    "Geospatial Analysis",
     "Hydrography",
-    "Remote sensing",
-    "Geographic information systems"
+    "UAS/UAV Operations",
+    "Synthetic aperture radar",
+    "Radar altimetry",
+    "Planetary science"
   ],
-  "alumniOf": {
-    "@type": "CollegeOrUniversity",
-    "name": "University of Aberdeen"
-  },
   "sameAs": [
     "https://scholar.google.com/citations?user=u40c4-gAAAAJ",
     "https://www.linkedin.com/in/shobha-mourya-dumpati-99794b279",
@@ -369,6 +365,12 @@
       line-height: 1.55;
       }
 
+     .project-venue {
+      color: var(--text-muted);
+      font-size: 11px;
+      margin-top: 8px;
+     }
+
      .project-title {
       color: var(--accent);
       font-weight: 600;
@@ -379,41 +381,6 @@
     
   
     
-    /* Research themes */
-    .section-note { color: var(--text-muted); font-size: 13px; margin: 6px 0 0; }
-    .theme-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 18px; margin-top: 18px; }
-    .theme-card {
-      background: var(--panel); border: 1px solid var(--border); border-radius: 12px;
-      padding: 18px 20px; box-shadow: 0 0 18px rgba(0,0,0,0.5); font-size: 13px; line-height: 1.6;
-      transition: border-color 0.25s ease;
-    }
-    .theme-card:hover { border-color: var(--accent-soft); }
-    .theme-tag { color: var(--text-muted); font-size: 10px; text-transform: uppercase; letter-spacing: 1px; }
-    .theme-card h3 { color: var(--accent); font-size: 17px; margin: 6px 0 8px; }
-    .theme-card p { margin: 0 0 12px; }
-    .paper-list { list-style: none; padding: 0; margin: 0; border-top: 1px solid var(--border); }
-    .paper-list li { padding: 10px 0; border-bottom: 1px dashed var(--border); font-size: 12px; }
-    .paper-list li:last-child { border-bottom: none; padding-bottom: 0; }
-    .paper-title { display: block; color: var(--text-main); }
-    .paper-venue { display: block; color: var(--text-muted); font-size: 11px; margin-top: 3px; }
-    .paper-status { color: var(--accent); }
-    .paper-links { display: block; margin-top: 4px; font-size: 11px; }
-    .paper-links a { color: var(--accent); margin-right: 14px; text-decoration: none; }
-    .paper-links a:hover { text-decoration: underline; }
-    @media (max-width: 700px) { .theme-grid { grid-template-columns: 1fr; } }
-
-    /* Fugro skill groups */
-    .skill-group { margin-top: 16px; }
-    .skill-group .chips { margin-top: 8px; }
-
-    /* Tools */
-    .chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; }
-    .chip {
-      font-size: 11px; padding: 5px 11px; border-radius: 14px;
-      border: 1px solid var(--border); background: var(--panel); color: var(--text-main);
-    }
-    .chip:hover { border-color: var(--accent-soft); color: var(--accent); }
-
     #about .card {
       line-height: 1.9;   /* increases vertical spacing */
       letter-spacing: 0.1px; /* optional: improves readability */
@@ -565,9 +532,8 @@
       <nav class="nav-links">
         <a href="#home">/home</a>
         <a href="#about">/about</a>
-        <a href="#research">/research</a>
         <a href="#fugro">/fugro</a>
-        <a href="#skills">/tools</a>
+        <a href="#projects">/projects</a>
         <a href="#earth-visualization">/globe</a>
         <a href="#contact">/contact</a>
       </nav>
@@ -588,9 +554,9 @@
             <img src="profile.jpeg" class="profile" alt="Shobha Mourya Dumpati">
 
             <div class="tagline">
-              Planetary radar and altimetry • SAR and InSAR<br>
-              Hydrographic and Geophysical Data Processor<br>
-              Independent researcher, <a href="https://mitifield.org/">Miti Field Laboratories</a>
+              Planetary Radar • SAR • Altimetry<br>
+              Hydrographic &amp; Geophysical Data Processor<br>
+              Independent Researcher, Miti Field Laboratories
             </div>
 
             <div class="links" style="margin-top:10px;">
@@ -598,6 +564,7 @@
               <a href="https://scholar.google.com/citations?user=u40c4-gAAAAJ">Scholar</a>
               <a href="https://orcid.org/0009-0006-7086-7058">ORCID</a>
               <a href="https://github.com/shobhamouryadumpati">GitHub</a>
+              <a href="https://mitifield.org/">Miti Field</a>
             </div>
           </div>
 
@@ -618,149 +585,139 @@
           <h2>About Me</h2>
           <div class="card">
             <p>
-              My background is in GIS and remote sensing, and since 2024 in hydrographic and geophysical survey data processing at Fugro. There, every dataset is calibrated, checked against IHO standards and client specifications, and documented before it reaches a client. I apply the same checks to radar and altimetry data, asking how far the measurements can be trusted and what they can tell us about ice, brines and planetary surfaces.
+              My background is in GIS and remote sensing, and since 2024 in hydrographic and geophysical survey data processing at Fugro, where every dataset is calibrated, checked against IHO standards and client specifications, and documented before it reaches a client. I apply the same checks to radar and altimetry data, asking how far the measurements can be trusted and what they can tell us about ice, brines and planetary surfaces.
             </p>
+
             <p>
-              My independent research is sole-authored and runs through <a href="https://mitifield.org/">Miti Field Laboratories</a>. It covers Sentinel-1 SAR and InSAR over Antarctic ice shelves, Magellan radar altimetry of Venus, Cassini radar bathymetry of Titan's seas and the accuracy of planetary DEMs. It uses open data only, and the code and data for each paper are archived on Zenodo.
+              My independent research is sole-authored and done through Miti Field Laboratories. It covers SAR and InSAR over Antarctic ice shelves, Magellan radar altimetry of Venus, Cassini radar bathymetry of Titan's seas and the accuracy of planetary DEMs, all using open data, with code and data archived on Zenodo.
             </p>
+
             <p>
-              I am based in Aberdeen, Scotland. I am a Fellow of the Geological Society of London (FGS), a Fellow of the Royal Geographical Society with IBG (FRGS) and a member of the Indian Society of Remote Sensing. I am also an Accredited Spatial Scientist and a UAS/UAV pilot. Outside research I run a software-defined radio ground station that receives Meteor-M weather satellite images over Aberdeen.
+              Based in Aberdeen, Scotland, I am a Fellow of the Geological Society of London (FGS) and a Fellow of the Royal Geographical Society (FRGS). I am also an Accredited Spatial Scientist and a certified UAS/UAV Pilot.
             </p>
           </div>
         </section>
 
-        <!-- RESEARCH -->
-        <section id="research">
-          <h2>Research</h2>
-          <p class="section-note">Sole-authored work on open data. Code and data are archived on Zenodo.</p>
-          <div class="theme-grid">
-            <div class="theme-card">
-              <div class="theme-tag">SAR · InSAR · Antarctica</div>
-              <h3>Ice shelves</h3>
-              <p>A seven-year Sentinel-1 C-band time series over five Antarctic ice shelves, looking for brine infiltration and firn densification in the backscatter record, and InSAR detection of grounding-line hinges on the Fimbul Ice Shelf.</p>
-              <ul class="paper-list">
-                <li>
-                  <span class="paper-title">Seven-year Sentinel-1 C-band SAR time series reveals brine infiltration signatures and progressive firn densification across Antarctic ice shelves</span>
-                  <span class="paper-venue">International Journal of Remote Sensing · <span class="paper-status">under review</span></span>
-                  <span class="paper-links"><a href="https://doi.org/10.22541/essoar.15005348/v2" target="_blank" rel="noopener">Preprint</a></span>
-                </li>
-                <li>
-                  <span class="paper-title">Physics-informed unsupervised detection of grounding-line hinges via SAR interferometry: implications for ice shelf stability assessment on the Fimbul Ice Shelf</span>
-                  <span class="paper-venue">Advances in Space Research · <span class="paper-status">under review</span></span>
-                  <span class="paper-links"><a href="https://doi.org/10.22541/essoar.177177354.40412928/v1" target="_blank" rel="noopener">Preprint</a></span>
-                </li>
-              </ul>
-            </div>
-            <div class="theme-card">
-              <div class="theme-tag">Radar altimetry · Venus</div>
-              <h3>Magellan at Venus</h3>
-              <p>Automated re-tracking of 4.33 million Magellan altimetry footprints, and a validation protocol that controls for leakage when the reference DEM was built from the same data. The tests were pre-registered on Zenodo before the results were run.</p>
-              <ul class="paper-list">
-                <li>
-                  <span class="paper-title">Validating Magellan radar altimetry against a DEM built from it: four leakage traps and a leakage-controlled protocol</span>
-                  <span class="paper-venue">IEEE Transactions on Geoscience and Remote Sensing · <span class="paper-status">under review</span></span>
-                  <span class="paper-links"><a href="https://doi.org/10.22541/essoar.15013139/v1" target="_blank" rel="noopener">Preprint</a><a href="https://doi.org/10.5281/zenodo.24624320" target="_blank" rel="noopener">Code and data</a></span>
-                </li>
-                <li>
-                  <span class="paper-title">Validating Magellan radar altimetry against a DEM built from it (poster)</span>
-                  <span class="paper-venue">58th Lunar and Planetary Science Conference, abstract #1012 · <span class="paper-status">2027</span></span>
-                </li>
-              </ul>
-            </div>
-            <div class="theme-card">
-              <div class="theme-tag">Radar bathymetry · Titan</div>
-              <h3>Titan's seas</h3>
-              <p>Cassini radar depths for Titan's seas graded against the IHO S-44 survey orders used for charting on Earth, using per-burst data shared by the Cassini radar team.</p>
-              <ul class="paper-list">
-                <li>
-                  <span class="paper-title">How reliable are Titan's sea depths? An IHO S-44 classification of Cassini bathymetry and the volume of Titan's surface liquids</span>
-                  <span class="paper-venue">IEEE Transactions on Geoscience and Remote Sensing · <span class="paper-status">under review</span></span>
-                  <span class="paper-links"><a href="https://doi.org/10.22541/essoar.15011753/v1" target="_blank" rel="noopener">Preprint</a></span>
-                </li>
-              </ul>
-            </div>
-            <div class="theme-card">
-              <div class="theme-tag">DEMs · control networks</div>
-              <h3>How far can planetary maps be trusted?</h3>
-              <p>Accuracy classes for planetary DEMs and control networks, modelled on the survey standards used offshore, and applied to lunar DEMs at the Artemis III landing sites.</p>
-              <ul class="paper-list">
-                <li>
-                  <span class="paper-title">A prescriptive accuracy tier framework for planetary DEMs, modelled on IHO S-44</span>
-                  <span class="paper-venue">Planetary and Space Science · <span class="paper-status">under review</span></span>
-                  <span class="paper-links"><a href="https://doi.org/10.22541/essoar.15007976/v1" target="_blank" rel="noopener">Preprint</a></span>
-                </li>
-                <li>
-                  <span class="paper-title">No common yardstick: an accuracy classification for planetary control networks</span>
-                  <span class="paper-venue">Planetary and Space Science · <span class="paper-status">under review</span></span>
-                </li>
-                <li>
-                  <span class="paper-title">Archive the parts of merged planetary topography</span>
-                  <span class="paper-venue">Nature Astronomy, Correspondence · <span class="paper-status">under review</span></span>
-                </li>
-              </ul>
-            </div>
-            <div class="theme-card">
-              <div class="theme-tag">Laser altimetry · Earth</div>
-              <h3>ICESat-2 on Earth</h3>
-              <p>ICESat-2 laser altimetry over small Scottish rivers and shallow reef water, including fusion with Sentinel-2 to map benthic habitats in the Florida Keys.</p>
-              <ul class="paper-list">
-                <li>
-                  <span class="paper-title">Multi-sensor fusion of Sentinel-2 imagery and ICESat-2 satellite laser bathymetry for benthic habitat classification in Key Largo, Florida Keys</span>
-                  <span class="paper-venue">Remote Sensing Applications: Society and Environment 43, 102102 (2026) · <span class="paper-status">published</span></span>
-                  <span class="paper-links"><a href="https://doi.org/10.1016/j.rsase.2026.102102" target="_blank" rel="noopener">Article</a><a href="https://doi.org/10.5281/zenodo.20122641" target="_blank" rel="noopener">Data</a></span>
-                </li>
-                <li>
-                  <span class="paper-title">Validation of ICESat-2 ATL13 Version 7 water surface elevation on small high-latitude rivers: a case study of the River Dee and River Don, Aberdeenshire, Scotland</span>
-                  <span class="paper-venue">Hydrological Sciences Journal · <span class="paper-status">revision submitted</span></span>
-                </li>
-              </ul>
-            </div>
-          </div>
-        </section>
-
-        <!-- FUGRO -->
+        <!-- SKILLS -->
         <section id="fugro">
-          <h2>Survey Work at Fugro</h2>
+          <h2>Fugro</h2>
           <div class="card">
             <p>
-              I have worked at Fugro GB Ltd since February 2024 as a hydrographic and geophysical data processor. I take survey data from vessels, AUVs, USVs and ROVs from acquisition and calibration through to quality-checked final deliverables, on offshore wind, UXO, pipeline inspection and regional surveys across Europe, Africa and the Middle East. I have worked as a Project Lead / Lead Processor on AUV-based geophysical surveys and several other geophysical projects, and I work both offshore and from Fugro's Remote Operations Centre.
-            </p>
-            <p>
-              I have also written six in-house automation and QC tools that my colleagues now use, covering navigation and geodesy QC, tide conversion, AUV position audits, MBES noise logging and batch CSAR-to-GeoTIFF conversion. They cut processing time on routine tasks by 20 to 30%.
+              Hydrographic and Geophysical Data Processor at Fugro GB Ltd since February 2024. I process survey data from vessels, AUVs, USVs and ROVs, from acquisition and calibration through to final client deliverables, on offshore wind, UXO, pipeline inspection and regional surveys across Europe, Africa and the Middle East.
             </p>
             <ul>
-              <li>Remote Sensing (Optical, LiDAR, Radar, Hyperspectral, Multispectral)</li>
-              <li>InSAR Processing &amp; Analysis</li>
-              <li>Earth Observation Workflows &amp; Multi‑Sensor Fusion</li>
-              <li>GIS &amp; Spatial Analysis</li>
-              <li>Python for Geospatial Automation &amp; EO Pipelines</li>
-              <li>Machine Learning for Geospatial Data</li>
-              <li>Geophysical Mapping &amp; Charting</li>
-              <li>Bathymetric Data Processing &amp; QA/QC</li>
+              <li>GIS & Spatial Analysis</li>
+              <li>Python for Geospatial Automation</li>
+              <li>Geophysical Mapping & Charting</li>
+              <li>Bathymetric Data Processing & QA/QC</li>
               <li>Multibeam Processing (Kongsberg EM2040 Variants)</li>
-              <li>Backscatter Processing &amp; Seafloor Characterisation</li>
+              <li>Backscatter Processing & Seafloor Characterisation</li>
               <li>Singlebeam Processing (Kongsberg EA/EM Series)</li>
               <li>Navigation Processing for Marine Geophysical Surveys</li>
               <li>AUV Data Processing (Kongsberg Platforms)</li>
-              <li>Water‑Column Processing &amp; Seep Detection / Hunting</li>
+              <li>Water‑Column Processing & Seep Detection / Hunting</li>
               <li>Marine Environmental Surveys</li>
-              <li>Rig &amp; Site Surveys</li>
+              <li>Rig & Site Surveys</li>
               <li>Pipeline Investigation Surveys PINS</li>
               <li>Corridor Surveys</li>
-              <li>UAV/UAS Data Acquisition &amp; Processing</li>
-              <li>Cartography &amp; Geovisualization</li>
-              <li>Spatial Data Infrastructure &amp; Geospatial Data Management</li>
+              <li>UAV/UAS Data Acquisition & Processing</li>
+              <li>Cartography & Geovisualization</li>
+              <li>Spatial Data Infrastructure & Geospatial Data Management</li>
             </ul>
           </div>
         </section>
 
-        <!-- TOOLS -->
-        <section id="skills">
-          <h2>Research Tools</h2>
-          <div class="chips">
-            <span class="chip">Sentinel-1</span><span class="chip">InSAR</span><span class="chip">Magellan ARCDR</span><span class="chip">ICESat-2</span><span class="chip">SWOT</span><span class="chip">Python</span><span class="chip">xarray</span><span class="chip">GDAL</span><span class="chip">QGIS</span><span class="chip">ArcGIS Pro</span><span class="chip">Google Earth Engine</span><span class="chip">PostGIS</span><span class="chip">R</span><span class="chip">Monte Carlo uncertainty</span><span class="chip">Pre-registered tests</span>
-          </div>
-        </section>
+        <!-- Research PROJECTS -->
+<section id="projects">
+  <h2>Research Projects</h2>
+  <div class="projects-grid">
+
+    <div class="project-card">
+      <div class="project-title">
+        <a href="https://doi.org/10.1016/j.rsase.2026.102102" target="_blank">
+        Multi-Sensor Fusion of Sentinel-2 Imagery and ICESat-2 Satellite Laser Bathymetry for Benthic Habitat Classification in Key Largo, Florida Keys
+        </a>
+      </div>
+      Developed a method to integrate Sentinel-2 imagery and ICESat-2 satellite laser bathymetry for accurate benthic habitat mapping in coral reef areas.
+      <div class="project-venue">Remote Sensing Applications: Society and Environment (2026) · Published</div>
+    </div>
+
+    <div class="project-card">
+      <div class="project-title">
+        <a href="https://doi.org/10.22541/essoar.15005348/v2" target="_blank">
+        Seven-year Sentinel-1 C-band SAR time series reveals brine infiltration signatures and progressive firn densification across Antarctic ice shelves
+        </a>
+      </div>
+      Conducted a seven-year (2019–2025) Sentinel-1 C-band SAR time-series analysis of Antarctic ice shelves, quantifying seasonal and interannual backscatter variability using radiometrically calibrated γ⁰ observations. The study provides the first systematic C-band satellite evidence of persistent brine infiltration at the Nickerson and Sulzberger Ice Shelves and identifies statistically significant long-term firn densification trends across multiple Antarctic ice shelves.
+      <div class="project-venue">International Journal of Remote Sensing · Under review · Preprint</div>
+    </div>
+
+    <div class="project-card">
+      <div class="project-title">
+        <a href="https://doi.org/10.22541/essoar.177177354.40412928/v1" target="_blank">
+        Physics-Informed Unsupervised Detection of Grounding-Line Hinges via SAR Interferometry: Implications for Ice Shelf Stability Assessment on the Fimbul Ice Shelf
+        </a>
+      </div>
+      Determined the grounding-line hinge position of the Fimbul Ice Shelf using Synthetic Aperture Radar (SAR) interferometric data.
+      <div class="project-venue">Advances in Space Research · Under review · Preprint</div>
+    </div>
+
+    <div class="project-card">
+      <div class="project-title">
+        <a href="https://doi.org/10.22541/essoar.15013139/v1" target="_blank">
+        Validating Magellan Radar Altimetry Against a DEM Built From It: Four Leakage Traps and a Leakage-Controlled Protocol
+        </a>
+      </div>
+      Re-tracked 4.33 million Magellan altimetry footprints of Venus and validated them with a protocol that controls for leakage between the altimetry and the reference DEM. Also presented as a poster at the 58th Lunar and Planetary Science Conference (abstract #1012).
+      <div class="project-venue">IEEE Transactions on Geoscience and Remote Sensing · Under review · Preprint</div>
+    </div>
+
+    <div class="project-card">
+      <div class="project-title">
+        <a href="https://doi.org/10.22541/essoar.15011753/v1" target="_blank">
+        How Reliable Are Titan's Sea Depths? An IHO S-44 Classification of Cassini Bathymetry and the Volume of Titan's Surface Liquids
+        </a>
+      </div>
+      Graded Cassini radar depths for Titan's seas against the IHO S-44 survey orders used for charting on Earth.
+      <div class="project-venue">IEEE Transactions on Geoscience and Remote Sensing · Under review · Preprint</div>
+    </div>
+
+    <div class="project-card">
+      <div class="project-title">
+        Archive the Parts of Merged Planetary Topography
+      </div>
+      A Correspondence on keeping the component datasets of merged planetary DEMs available for independent validation.
+      <div class="project-venue">Nature Astronomy · Under review</div>
+    </div>
+
+    <div class="project-card">
+      <div class="project-title">
+        <a href="https://doi.org/10.22541/essoar.15007976/v1" target="_blank">
+        A Prescriptive Accuracy Tier Framework for Planetary DEMs, Modelled on IHO S-44
+        </a>
+      </div>
+      Accuracy tiers for planetary DEMs, applied to lunar DEMs at the Artemis III landing sites.
+      <div class="project-venue">Planetary and Space Science · Under review · Preprint</div>
+    </div>
+
+    <div class="project-card">
+      <div class="project-title">
+        No Common Yardstick: An Accuracy Classification for Planetary Control Networks
+      </div>
+      Accuracy classes for planetary control networks, modelled on geodetic network standards.
+      <div class="project-venue">Planetary and Space Science · Under review</div>
+    </div>
+
+    <div class="project-card">
+      <div class="project-title">
+        Validation of ICESat-2 ATL13 Version 7 Water Surface Elevation on Small High-Latitude Rivers: A Case Study of the River Dee and River Don, Aberdeenshire, Scotland
+      </div>
+      Validated ICESat-2 ATL13 water surface elevation data for high-latitude rivers in Scotland.
+      <div class="project-venue">Hydrological Sciences Journal · Revision submitted</div>
+    </div>
+
+  </div>
+</section>
 
 
         <!-- GLOBE -->
@@ -783,7 +740,7 @@
         </section>
 
         <footer>
-          © 2026 Shobha Mourya Dumpati | Planetary radar and altimetry • SAR and InSAR | All rights reserved 
+          © 2026 Shobha Mourya Dumpati | Planetary Radar • SAR • Altimetry | All rights reserved 
         </footer>
 
       </div>
@@ -803,9 +760,9 @@
       "$ whoami",
       "shobha.dumpati",
       "",
-      "$ load --modules \"SAR, InSAR, Altimetry, Hydrography\"",
+      "$ load --modules \"Hydrography, SAR, InSAR, Altimetry\"",
       "$ set-location \"Aberdeen, Scotland\"",
-      "$ status --now \"Processing survey data; checking radar on Venus, Titan and Antarctica.\"",
+      "$ status --now \"Processing marine data & exploring planets from space.\"",
       "$ ready"
     ];
 
